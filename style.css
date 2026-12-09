@@ -1,0 +1,93 @@
+:root {
+  --asosiy: #2F6B4F;
+  --toq: #1E2A23;
+  --och: #F5EFE4;
+  --matn: #1E2A23;
+  --kulrang: #66706A;
+  --chegara: #E4DCCD;
+  --urgu: #E3B261;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  color: var(--matn);
+  background: #fff;
+  line-height: 1.6;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+
+h1 { font-size: 54px; font-weight: 700; line-height: 1.1; }
+h2 { font-size: 36px; font-weight: 700; line-height: 1.2; }
+h3 { font-size: 20px; font-weight: 600; }
+
+.konteyner { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+/* Rasm o'rni (rasm qo'ymaguncha) */
+.rasm {
+  background: var(--och);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.rasm img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Tugmalar */
+.tugma {
+  display: inline-block;
+  padding: 12px 24px;
+  background: var(--asosiy);
+  color: #fff;
+  border: 1px solid var(--asosiy);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.tugma:hover { background: var(--toq); border-color: var(--toq); }
+
+.tugma-ikkinchi { background: transparent; color: var(--asosiy); }
+.tugma-ikkinchi:hover { background: var(--asosiy); color: #fff; }
+
+.tugma-kichik { padding: 6px 16px; font-size: 14px; }
+
+/* Header */
+.header { border-bottom: 1px solid var(--chegara); background: #fff; }
+.header-ichi { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+.logo { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 700; }
+.logo::before {
+  content: "";
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  background: var(--asosiy);
+}
+.menyu { display: flex; align-items: center; gap: 28px; font-size: 16px; }
+.menyu a { color: var(--kulrang); font-weight: 500; }
+.menyu a:hover, .menyu a.faol { color: var(--asosiy); }
+.menyu a.savat { color: #fff; background: var(--asosiy); padding: 8px 18px; border-radius: 8px; }
+
+/* Footer */
+.footer { background: var(--toq); color: #fff; padding: 48px 0 24px; margin-top: 80px; font-size: 14px; }
+.footer-ustun { display: grid; grid-template-columns: 2fr 2fr 1fr; gap: 32px; }
+.footer h4 { font-size: 14px; margin-bottom: 12px; }
+.footer p, .footer li { color: #C9D0CB; list-style: none; margin-bottom: 4px; }
+.footer a:hover { color: var(--urgu); }
+.footer-past { margin-top: 40px; color: #8C968F; font-size: 12px; }
+.footer .brend { font-size: 18px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+
+/* Kitob kartochkasi (hamma sahifada ishlatiladi) */
+.kartochka {
+  background: #fff;
+  border: 1px solid var(--chegara);
+  border-radius: 12px;
+  padding: 12px;
+}
+.kartochka .rasm { aspect-ratio: 3 / 4; margin-bottom: 12px; }
+.kartochka h3 { font-size: 16px; }
+.kartochka .muallif { font-size: 14px; color: var(--kulrang); }
+.kartochka .pastki { display: flex; align-items: center; justify-content: space-between; margin-top: 12px; }
+.narx { color: var(--asosiy); font-weight: 700; font-size: 16px; }
